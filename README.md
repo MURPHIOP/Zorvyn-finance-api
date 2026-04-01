@@ -1,6 +1,8 @@
-# 💸 Zorvyn Finance System Backend
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FACFE,100:00F2FE&height=220&section=header&text=Finance%20Backend%20System&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FastAPI%20•%20SQLAlchemy%20•%20Analytics%20•%20RBAC&descAlignY=60&descSize=18" />
+
+<br/>
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.110.0-009688?style=for-the-badge&logo=fastapi)
@@ -10,6 +12,8 @@
 ![Alembic](https://img.shields.io/badge/Alembic-Migrations-black?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Assignment%20Ready-success?style=for-the-badge)
 ![Docs](https://img.shields.io/badge/API-Swagger%20Docs-brightgreen?style=for-the-badge)
+
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00C2CB&center=true&vCenter=true&width=900&lines=Python-Based+Finance+System+Backend;Built+with+FastAPI+%2B+SQLAlchemy+%2B+Pydantic;Clean+Architecture+%7C+Role-Based+Access+%7C+Analytics;Internship-Grade+Backend+Engineering+Project" alt="Typing SVG" />
 
@@ -684,6 +688,16 @@ Possible future enhancements:
 # 🖼️ Visual Summary
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#E3F2FD',
+  'primaryTextColor': '#0D47A1',
+  'primaryBorderColor': '#90CAF9',
+  'lineColor': '#64B5F6',
+  'secondaryColor': '#E8F5E9',
+  'tertiaryColor': '#FFF3E0',
+  'background': '#FFFFFF'
+}}}%%
+
 mindmap
   root((Finance Backend))
     CRUD
